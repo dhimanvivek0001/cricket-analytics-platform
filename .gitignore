@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+*.db
+*.duckdb
+*.pkl
+mlruns/
+dbt_cricket/target/
+dbt_cricket/dbt_packages/
+venv/
+.env
